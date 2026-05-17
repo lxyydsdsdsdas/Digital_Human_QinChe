@@ -1,0 +1,7 @@
+{
+  "id": "pixel-doraemon",
+  "displayName": "Pixel Doraemon",
+  "description": "A rounder, cuter pixel-art machine-cat pet with bamboo-copter movement, time-machine work mode, and pocket-review pose.",
+  "spritesheetPath": "spritesheet.webp",
+  "kind": "creature"
+}

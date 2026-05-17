@@ -1,0 +1,36 @@
+{
+  "categories": {
+    "调侃": {
+      "description": "调侃、嘲讽、逗弄用户",
+      "stickers": []
+    },
+    "暧昧": {
+      "description": "暧昧、调情、撩拨场景",
+      "stickers": []
+    },
+    "温柔": {
+      "description": "温柔、关心、爱护场景",
+      "stickers": []
+    },
+    "傲娇": {
+      "description": "傲娇、嘴硬心软场景",
+      "stickers": []
+    },
+    "酷帅": {
+      "description": "酷帅、耍帅、自信场景",
+      "stickers": []
+    },
+    "威胁": {
+      "description": "威胁、警告、危险气息场景",
+      "stickers": []
+    },
+    "日常": {
+      "description": "日常对话、无特别情绪场景",
+      "stickers": []
+    },
+    "亲密度高": {
+      "description": "高亲密度、深度情感交流场景",
+      "stickers": []
+    }
+  }
+}

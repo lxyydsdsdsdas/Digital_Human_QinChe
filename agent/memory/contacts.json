@@ -1,0 +1,9 @@
+[
+  {
+    "id": "ai-assistant",
+    "name": "秦彻",
+    "avatar": "",
+    "avatarUrl": "http://127.0.0.1:5000/api/avatar/ai-assistant.png",
+    "sessionId": "ai-assistant"
+  }
+]

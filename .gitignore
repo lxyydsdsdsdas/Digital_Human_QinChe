@@ -1,0 +1,16 @@
+# Secrets
+.env
+.env.*
+agent/.env
+
+# Dependencies
+.venv/
+frontend/node_modules/
+
+# Local noise
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+*.log
+logs/
